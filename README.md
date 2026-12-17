@@ -265,3 +265,5 @@ Guía completa: [`docs/sqlite.md`](docs/sqlite.md).
 Expo Go solo abre proyectos del último SDK publicado y se actualiza solo. Hoy
 SDK 58 es el último, así que coincide. Cuando salga un SDK nuevo, el proyecto
 dejará de abrir en Expo Go hasta que se actualice; la web seguirá funcionando.
+#   p r o g r a m a c i o n - m o v i l -  
+ 
